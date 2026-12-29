@@ -66,3 +66,7 @@ projects/recruitment_agent/data/
 # Temporary debugging and inspection scripts
 debug_*.py
 inspect_*.py
+
+# Local candidate access administration scripts
+projects/recruitment_agent/grant_test_recruiter_access.py
+projects/recruitment_agent/check_candidate_access.py
