@@ -1,0 +1,68 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
+
+# Generated data
+logs/
+
+# Python package build metadata
+*.egg-info/
+
+# Candidate and generated data
+data/
+resumes/
+summaries/
+
+# Vector database
+chroma_db/
+chroma_db*/
+
+
+# Candidate resumes and personal data
+projects/file_system_assistant/resumes/
+projects/file_system_assistant/summaries/
+
+# RAG source data and generated vector database
+projects/production_rag/data/
+projects/production_rag/chroma_db/
+
+# Recruitment Agent local databases and generated data
+projects/recruitment_agent/data/
+
+# Generated reports and logs
+**/recruitment_reports/
+**/summaries/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Python packaging metadata
+*.egg-info/
+
+# Local AI editor/agent configuration
+.agents/
+.claude/
+
+# Temporary debugging and inspection scripts
+debug_*.py
+inspect_*.py

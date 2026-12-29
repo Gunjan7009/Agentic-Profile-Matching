@@ -1,0 +1,36 @@
+# Environment and configuration
+python-dotenv
+pydantic
+
+# LLM integration
+openai
+
+# Document processing
+pypdf
+pymupdf
+python-docx
+
+# Vector database and embeddings
+chromadb
+sentence-transformers
+
+# Retrieval
+rank-bm25
+numpy
+
+# Data handling
+pandas
+
+# Agent workflow
+langgraph
+langgraph-checkpoint-sqlite
+
+# Interface
+streamlit
+fastapi
+uvicorn
+
+# Testing
+pytest
+pytest-cov
+pytest-mock
